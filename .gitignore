@@ -1,0 +1,63 @@
+# Local Android SDK, reverse-engineering tools, and decompiler output
+/android-sdk/
+/tools/
+/out/
+
+# Official vendor packages and local samples
+/MOJAWA*.apk
+/MOJAWA*.apks
+/MOJAWA*.xapk
+
+# Generated build files (the signed test APK in dist/ is kept on purpose)
+/StarClipBattery/build/
+*.idsig
+*.apk.idsig
+*.dex
+*.class
+
+# Android Studio / Gradle / other IDE state
+.gradle/
+.idea/
+.vscode/
+*.iml
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Signing material: keep only the deliberately public test key
+*.jks
+*.keystore
+*.p12
+*.pfx
+keystore.properties
+!StarClipBattery/keystore/debug.keystore
+
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+*.egg-info/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Logs, crash dumps, and temporary editor files
+*.log
+*.hprof
+*.tmp
+*.swp
+*.swo
+*~
+
+# Operating-system metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
